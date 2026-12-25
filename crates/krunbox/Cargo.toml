@@ -1,0 +1,27 @@
+[package]
+name = "krunbox"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Cross-platform microVM MCP sandbox CLI and server"
+
+[dependencies]
+anyhow = { workspace = true }
+clap = { workspace = true }
+dirs = { workspace = true }
+figlet-rs = { workspace = true }
+flate2 = { workspace = true }
+futures-util = { workspace = true }
+hex = { workspace = true }
+indicatif = { workspace = true }
+krunbox-proto = { path = "../krunbox-proto", features = ["async"] }
+libc = { workspace = true }
+libloading = { workspace = true }
+owo-colors = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+tar = { workspace = true }
+tokio = { workspace = true }
+unicode-width = { workspace = true }

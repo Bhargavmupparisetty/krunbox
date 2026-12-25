@@ -1,0 +1,12 @@
+[package]
+name = "krunbox-guest"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Lightweight static guest agent daemon running inside the krunbox microVM"
+
+[dependencies]
+flate2 = { workspace = true }
+krunbox-proto = { path = "../krunbox-proto" }
+libc = { workspace = true }
+tar = { workspace = true }

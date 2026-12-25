@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strawberry"
+version = "0.1.0"
+description = "Extensible LLM Agent OS toolbox inside krunbox (starting with the web crawler & sitemap mapper)"
+requires-python = ">=3.9"
+
+[project.scripts]
+strawberry = "strawberry.cli:main"
